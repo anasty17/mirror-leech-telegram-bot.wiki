@@ -1,6 +1,6 @@
 <h1 align="center">Features</h1>
 
-### By [Anas](https://github.com/anasty17)
+## By [Anas](https://github.com/anasty17)
 
 - qBittorrent client including selection of files from torrent before downloading
 
