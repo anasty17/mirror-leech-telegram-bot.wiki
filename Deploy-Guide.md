@@ -205,7 +205,7 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
       <tbody>
           <tr>
               <td align="center"><code>DATABASE_URL</code></td>
-              <td>Your Database URL. Follow this <a href"https://github.com/anasty17/mirror-leech-telegram-bot/tree/master#generate-database">Generate Database</a> to generate database. Data saved in Database: auth and sudo users, leech settings including thumbnails for each user and rss data.<br/>
+              <td>Your Database URL. Follow this <a href"https://github.com/anasty17/mirror-leech-telegram-bot/wiki/Extras#d-generate-database">Generate Database</a> to generate database. Data saved in Database: auth and sudo users, leech settings including thumbnails for each user and rss data.<br/>
               (NOTE: If deploying on heroku and using heroku postgresql delete this variable from config.env file. <code>DATABASE_URL</code> will be grabbed from heroku variables.)</td>
           </tr>
           <tr>
@@ -222,7 +222,7 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
           </tr>
           <tr>
               <td align="center"><code>USE_SERVICE_ACCOUNTS</code><br/>(bool)</td>
-              <td>Whether to use Service Accounts or not. For this to work see <a href="">Using Service Accounts</a> section below.</td>
+              <td>Whether to use Service Accounts or not. For this to work see <a href="https://github.com/anasty17/mirror-leech-telegram-bot/wiki/Extras#b-using-service-accounts-sa">Using Service Accounts</a> section below.</td>
           </tr>
           <tr>
               <td align="center"><code>INDEX_URL</code></td>
@@ -318,12 +318,12 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
           </tr>
           <tr>
               <td align="center"><code>MULTI_SEARCH_URL</code></td>
-              <td>Check <code>drive_folder</code> setup <a href="">here</a>. Write <code>drive_folder</code> file <a href="https://gist.github.com/">here</a>. Open the raw file of that gist, it's URL will be your required value. Should be in this form after removing commit id:<br/>
+              <td>Check <code>drive_folder</code> setup <a href="https://github.com/anasty17/mirror-leech-telegram-bot/wiki/Extras#e-multi-search-ids">here</a>. Write <code>drive_folder</code> file <a href="https://gist.github.com/">here</a>. Open the raw file of that gist, it's URL will be your required value. Should be in this form after removing commit id:<br/>
               <code>https://gist.githubusercontent.com/username/gist-id/raw/drive_folder</code></td>
           </tr>
           <tr>
               <td align="center"><code>YT_COOKIES_URL</code></td>
-              <td>YouTube authentication cookies. Check setup <a href="">here</a>. Use gist raw link and remove commit id from the link, so you can edit it from gists only.</td>
+              <td>YouTube authentication cookies. Check setup <a href="https://github.com/ytdl-org/youtube-dl#how-do-i-pass-cookies-to-youtube-dl">here</a>. Use gist raw link and remove commit id from the link, so you can edit it from gists only.</td>
           </tr>
           <tr>
               <td align="center"><code>NETRC_URL</code></td>
@@ -367,7 +367,7 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
           </tr>
           <tr>
               <td align="center"><code>PHPSESSID</code> and <code>CRYPT</code></td>
-              <td>Cookies for gdtot google drive link generator. Follow <a href="">these</a> steps.</td>
+              <td>Cookies for gdtot google drive link generator. Follow <a href="https://github.com/anasty17/mirror-leech-telegram-bot/wiki/Extras#f-gdtot-cookies">these</a> steps.</td>
           </tr>
           <tr>
               <td align="center"><code>TORRENT_DIRECT_LIMIT</code></td>
