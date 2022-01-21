@@ -425,11 +425,19 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
   ```
 
 > If you get error like this 👇,
-> 
+>
+> ![](https://telegra.ph/file/c0ec2e3bc8162d301a1a9.png)
+>
 > then run this and try again:
+>```shell
+>sed -i 's/\r//' helper.sh
+>```
 
 > If you get error like this 👇,
-> 
+>
+> ![](https://telegra.ph/file/220076cadbbff8eb76805.png)
+>
+> then you are probably using WSL, so remove heroku bin folder from PATH in environment variables and then run this in your linux shell, and try again:
 > ```shell
 > curl https://cli-assets.heroku.com/install.sh | sh
 > ```
