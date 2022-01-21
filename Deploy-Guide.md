@@ -12,7 +12,7 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
 
 ## 0. <u>Prerequisites</u>
 
-#### • PC/VPS
+### • PC/VPS
 
         1. Python (don't forget to [add it](https://www.geeksforgeeks.org/how-to-add-python-to-windows-path/) to PATH)
 
@@ -22,7 +22,7 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
 
         4. WSL (if you have [Windows](https://docs.microsoft.com/en-us/windows/wsl/install))
 
-#### • Goorm IDE (easy way)
+### • Goorm IDE (easy way)
 
         1. Goorm account ([here](https://ide.goorm.io/))
 
@@ -32,7 +32,7 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
 
 ## 1. <u>Getting things ready</u>
 
-#### a) On PC
+### a) On PC
 
 - Navigate to the folder in which you would like to clone the repo. Right click and choose 'Git Bash Here'. Now run the command
   
@@ -42,7 +42,7 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
 
 > Use your own fork/clone link if you want to make changes or want to use `UPSTREAM_REPO` var
 
-#### b) On Goorm IDE
+### b) On Goorm IDE
 
 - Go to [ide.goorm.io](http://ide.goorm.io/) and make a new account if you don't have one
 
@@ -60,7 +60,7 @@ For deploying on VPS, proprietary steps, if any, are shown. Most of the steps ar
   git clone https://github.com/anasty17/mirror-leech-telegram-bot
   ```
 
-#### c) For VPS
+### c) For VPS
 
 - Clone this repo:
   
